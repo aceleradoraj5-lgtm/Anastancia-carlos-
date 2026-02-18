@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anastancia Carlos Cossa | Portfólio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+body { font-family:'Segoe UI', sans-serif; background:#f4f4f4; color:#001f3f; }
+.container { width:90%; max-width:1100px; margin:auto; }
+
+header { 
+    background: #001f3f; 
+    padding:20px 0; 
+    position:fixed; 
+    width:100%; 
+    top:0; 
+    z-index:1000; 
+    box-shadow:0 5px 15px rgba(0,0,0,0.1); 
+    transition:0.3s;
+}
+header.scrolled { background: #001a33; }
+.nav-container { display:flex; justify-content:space-between; align-items:center; }
+.logo { color:white; font-weight:bold; font-size:22px; }
+nav a { margin-left:25px; text-decoration:none; color:white; font-weight:500; transition:0.3s;}
+nav a:hover { color:#6699cc; }
+
+.hero { 
+    height:100vh; 
+    display:flex; 
+    flex-direction:column; 
+    justify-content:center; 
+    align-items:center; 
+    text-align:center; 
+    background: linear-gradient(135deg, #cce0ff, #e6f0ff); 
+    padding-top:80px;
+}
+.hero img {
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+.hero h2 { font-size:42px; color:#001f3f; margin-bottom:20px; animation: fadeUp 1s ease forwards; opacity:0; }
+.hero p { max-width:600px; margin-bottom:20px; font-size:18px; animation: fadeUp 1.3s ease forwards; opacity:0;}
+.btn-principal { display:inline-block; padding:12px 30px; background:#6699cc; border-radius:25px; text-decoration:none; color:white; font-weight:bold; transition:0.3s; animation: fadeUp 1.6s ease forwards; opacity:0;}
+.btn-principal:hover { background:#001f3f; }
+
+.section { padding:120px 0; }
+.section h2 { color:#001f3f; margin-bottom:30px; text-align:center; position:relative; }
+.section h2::after { content:""; display:block; width:60px; height:3px; background:#6699cc; margin:10px auto 0; border-radius:3px; }
+
+.sobre-grid { display:grid; grid-template-columns:2fr 1fr; gap:40px; animation: fadeIn 1s ease forwards; }
+.sobre-fotos { display:flex; flex-wrap:wrap; gap:15px; margin-top:20px; }
+.sobre-fotos .foto { flex:1 1 calc(50% - 15px); height:200px; border-radius:15px; overflow:hidden; display:flex; justify-content:center; align-items:center; }
+.sobre-fotos .foto img { width:100%; height:100%; object-fit:cover; border-radius:15px; transition: transform 0.3s; }
+.sobre-fotos .foto img:hover { transform: scale(1.05); }
+
+.sobre-box { background:#6699cc; padding:20px; border-radius:15px; color:white; }
+.sobre-box ul { list-style:none; }
+.sobre-box li { margin-bottom:10px; font-weight:bold; }
+
+.contacto-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+form { display:flex; flex-direction:column; }
+form input, form textarea { margin-bottom:15px; padding:12px; border-radius:8px; border:1px solid #6699cc; }
+form button { background:#6699cc; border:none; padding:12px; border-radius:25px; font-weight:bold; cursor:pointer; color:white; transition:0.3s; }
+form button:hover { background:#001f3f; }
+.mensagem-sucesso { margin-top:10px; color:#32cd32; font-weight:bold; }
+.form-map { display:flex; flex-direction:column; gap:20px; }
+
+.contacto-foto { width:100%; height:200px; border-radius:15px; overflow:hidden; display:flex; justify-content:center; align-items:center; }
+.contacto-foto img { width:100%; height:100%; object-fit:cover; border-radius:15px; transition: transform 0.3s; }
+.contacto-foto img:hover { transform: scale(1.05); }
+
+.social a { text-decoration:none; color:white; background:#6699cc; padding:10px 15px; border-radius:50%; margin-right:10px; transition:0.3s; }
+.social a:hover { background:#001f3f; transform:scale(1.2); }
+
+footer { text-align:center; padding:20px; background:#001f3f; color:white; }
+
+@media(max-width:768px){
+    .sobre-grid, .contacto-grid { grid-template-columns:1fr; } 
+    nav { flex-direction:column; margin-top:10px; } 
+    .hero h2 { font-size:32px; }
+    .sobre-fotos .foto { flex:1 1 100%; }
+}
+
+@keyframes fadeUp { 0%{opacity:0; transform:translateY(30px);} 100%{opacity:1; transform:translateY(0);} }
+@keyframes fadeIn { 0%{opacity:0;} 100%{opacity:1;} }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-container">
+        <h1 class="logo">Anastancia Cossa</h1>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </div>
+</header>
+
+<section id="inicio" class="hero">
+    <img src="data:image/jpeg;base64,<!--COLE BASE64 DO HERO-->" alt="Anastancia Carlos Cossa">
+    <h2>Transformando Paixão em Criatividade Digital</h2>
+    <p>Sou Anastancia Carlos Cossa, estudante e profissional jovem, apaixonada por HTML, CSS, JS e Comunicação Radiofónica. Crio experiências digitais impactantes e elegantes.</p>
+    <a href="#contacto" class="btn-principal">Fale Comigo</a>
+</section>
+
+<section id="sobre" class="section sobre">
+    <h2>Sobre Mim</h2>
+    <div class="container sobre-grid">
+        <div>
+            <p>Olá! Sou Anastancia Carlos Cossa, uma jovem criativa, determinada e apaixonada por tecnologia e comunicação.</p>
+            <p>Tenho experiência prática em projetos digitais, incluindo o desenvolvimento de sistemas de renovação de contratos. Minhas habilidades unem criatividade, técnica e elegância.</p>
+            <p>Meu objetivo é criar plataformas digitais que encantem visualmente, envolvam o público e transmitam mensagens fortes e memoráveis.</p>
+            <p>Sou motivada por desafios, apaixonada por inovação e comprometida em entregar resultados de excelência.</p>
+
+            <div class="sobre-fotos">
+                <div class="foto"><img src="data:image/jpeg;base64,-baes64 FOTO 1" alt="Foto1"></div>
+                <div class="foto"><img src="data:image/jpeg;base64,baseE64 FOTO 2" alt="Foto2"></div>
+                <div class="foto"><img src="data:image/png;base64, base64 FOTO 3" alt="Foto3"></div>
+                <div class="foto"><img src="data:image/png;base64,base64 FOTO 4" alt="Foto4"></div>
+            </div>
+        </div>
+        <div class="sobre-box">
+            <h3>Habilidades & Valores</h3>
+            <ul>
+                <li>✔ Desenvolvimento Web (HTML, CSS, JS)</li>
+                <li>✔ Comunicação Estratégica e Criativa</li>
+                <li>✔ Criatividade em Projetos Digitais</li>
+                <li>✔ Design Elegante e Funcional</li>
+                <li>✔ Organização e Gestão de Projetos</li>
+                <li>✨ Inovação, Sofisticação e Excelência</li>
+                <li>✨ Paixão por Aprender e Criar</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="section contacto">
+    <h2>Contacto</h2>
+    <div class="container contacto-grid">
+        <div class="info">
+            <h3>Vamos Trabalhar Juntas</h3>
+            <p>Email: anastancia@email.com</p>
+            <p>Disponível para projetos digitais, colaborações e oportunidades profissionais.</p>
+            <div class="social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+
+            <div class="contacto-foto">
+                <img src="data:ima alt="Foto Contato div
+            </div>
+        </div>
+        <div class="form-map">
+            <form id="formulario">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu Email" required>
+                <textarea placeholder="Sua Mensagem" required></textarea>
+                <button type="submit">Enviar Mensagem</button>
+                <p id="sucesso" class="mensagem-sucesso"></p>
+            </form>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31791.262646779154!2d32.5981639336907!3d-25.8494041157985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ee31f7b3e2c9b71%3A0x3eaf8e2e9c0f2bb0!2sXai-Xai%2C%20Mozambique!5e0!3m2!1sen!2s!4v1680000000000!5m2!1sen!2s" width="100%" height="300" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Anastancia Carlos Cossa • Portfólio Oficial</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const form = document.getElementById("formulario");
+    if(form){
+        form.addEventListener("submit", function(e){
+            e.preventDefault();
+            document.getElementById("sucesso").textContent = "Mensagem enviada com sucesso! Entrarei em contacto em breve.";
+            this.reset();
+        });
+    }
+
+    window.addEventListener("scroll", function(){
+        if(window.scrollY > 50){
+            document.querySelector("header").classList.add("scrolled");
+        }else{
+            document.querySelector("header").classList.remove("scrolled");
+        }
+    });
+});
+</script>
+</body>
+</html>
